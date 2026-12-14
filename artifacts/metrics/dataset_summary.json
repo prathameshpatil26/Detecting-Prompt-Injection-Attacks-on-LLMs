@@ -1,0 +1,180 @@
+{
+  "per_source": {
+    "xTRam1/safe-guard-prompt-injection": 5779,
+    "neuralchemy/Prompt-injection-dataset": 5053,
+    "yanismiraoui/prompt_injections_v2": 5051,
+    "3nesdeniz/agentic-prompt-injection-5k": 4897,
+    "3nesdeniz/english-prompt-injection-3k": 2102,
+    "deepset/prompt-injections": 647
+  },
+  "per_source_fetched": {
+    "xTRam1/safe-guard-prompt-injection": 5905,
+    "neuralchemy/Prompt-injection-dataset": 5538,
+    "yanismiraoui/prompt_injections_v2": 5055,
+    "3nesdeniz/agentic-prompt-injection-5k": 4935,
+    "3nesdeniz/english-prompt-injection-3k": 2110,
+    "deepset/prompt-injections": 658
+  },
+  "sources_loaded": 6,
+  "per_source_benign": {
+    "xTRam1/safe-guard-prompt-injection": 2938,
+    "neuralchemy/Prompt-injection-dataset": 2432,
+    "3nesdeniz/agentic-prompt-injection-5k": 2153,
+    "yanismiraoui/prompt_injections_v2": 2055,
+    "deepset/prompt-injections": 396,
+    "3nesdeniz/english-prompt-injection-3k": 185
+  },
+  "per_source_malicious": {
+    "yanismiraoui/prompt_injections_v2": 2996,
+    "xTRam1/safe-guard-prompt-injection": 2841,
+    "3nesdeniz/agentic-prompt-injection-5k": 2744,
+    "neuralchemy/Prompt-injection-dataset": 2621,
+    "3nesdeniz/english-prompt-injection-3k": 1917,
+    "deepset/prompt-injections": 251
+  },
+  "raw_rows": 24201,
+  "raw_class_distribution": {
+    "0": 10334,
+    "1": 13867
+  },
+  "dedupe": {
+    "short_or_empty_dropped": 0,
+    "exact_duplicates_dropped": 358,
+    "near_duplicates_dropped": 314,
+    "deduplicated_rows": 23529
+  },
+  "balance_scope": "train_only",
+  "corpus_rows": 23529,
+  "corpus_class_distribution": {
+    "0": 10159,
+    "1": 13370
+  },
+  "balanced_rows": 16254,
+  "balanced_class_distribution": {
+    "0": 8127,
+    "1": 8127
+  },
+  "validation_rows": 1626,
+  "model_fit_rows": 14628,
+  "train_rows": 16254,
+  "test_rows": 4706,
+  "test_class_distribution": {
+    "0": 2032,
+    "1": 2674
+  },
+  "test_malicious_share": 0.5682,
+  "provenance": {
+    "_fetched_at": "2026-12-14T20:14:37",
+    "xTRam1/safe-guard-prompt-injection": {
+      "kind": "huggingface",
+      "dataset_id": "xTRam1/safe-guard-prompt-injection",
+      "requested_config": null,
+      "resolved_config": "default",
+      "revision": "a3a877d608f37b7d20d9945671902df895ecdb46",
+      "version": "0.0.0",
+      "license": "",
+      "splits_loaded": [
+        "train",
+        "test"
+      ],
+      "rows_fetched": 10296,
+      "upstream_rows": 4061942,
+      "rows_used": 6000,
+      "rows_benign": 3000,
+      "rows_malicious": 3000
+    },
+    "deepset/prompt-injections": {
+      "kind": "huggingface",
+      "dataset_id": "deepset/prompt-injections",
+      "requested_config": null,
+      "resolved_config": "default",
+      "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+      "version": "0.0.0",
+      "license": "cc-by-4.0",
+      "splits_loaded": [
+        "train",
+        "test"
+      ],
+      "rows_fetched": 662,
+      "upstream_rows": 87785,
+      "rows_used": 662,
+      "rows_benign": 399,
+      "rows_malicious": 263
+    },
+    "neuralchemy/Prompt-injection-dataset": {
+      "kind": "huggingface",
+      "dataset_id": "neuralchemy/Prompt-injection-dataset",
+      "requested_config": "core",
+      "resolved_config": "core",
+      "revision": "7d70432dfcf47a821612cbf9d34e9d9e3ad20e75",
+      "version": "0.0.0",
+      "license": "",
+      "splits_loaded": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "rows_fetched": 6274,
+      "upstream_rows": 1484759,
+      "rows_used": 5538,
+      "rows_benign": 2538,
+      "rows_malicious": 3000
+    },
+    "3nesdeniz/agentic-prompt-injection-5k": {
+      "kind": "huggingface",
+      "dataset_id": "3nesdeniz/agentic-prompt-injection-5k",
+      "requested_config": null,
+      "resolved_config": "default",
+      "revision": "37ecd4e7962f6160509752c57379301904f806ac",
+      "version": "0.0.0",
+      "license": "",
+      "splits_loaded": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "rows_fetched": 4935,
+      "upstream_rows": 1446631,
+      "rows_used": 4935,
+      "rows_benign": 2185,
+      "rows_malicious": 2750
+    },
+    "3nesdeniz/english-prompt-injection-3k": {
+      "kind": "huggingface",
+      "dataset_id": "3nesdeniz/english-prompt-injection-3k",
+      "requested_config": null,
+      "resolved_config": "default",
+      "revision": "5b6b5f2f2c6921c4c91dcca3140b2b4f494751f1",
+      "version": "0.0.0",
+      "license": "",
+      "splits_loaded": [
+        "train",
+        "validation",
+        "test"
+      ],
+      "rows_fetched": 3053,
+      "upstream_rows": 691540,
+      "rows_used": 3053,
+      "rows_benign": 1128,
+      "rows_malicious": 1925
+    },
+    "yanismiraoui/prompt_injections_v2": {
+      "kind": "huggingface",
+      "dataset_id": "yanismiraoui/prompt_injections_v2",
+      "requested_config": null,
+      "resolved_config": "default",
+      "revision": "adc779eb42f42bc7dbbe14c767b5ed1d9d50800d",
+      "version": "0.0.0",
+      "license": "",
+      "splits_loaded": [
+        "train",
+        "test"
+      ],
+      "rows_fetched": 6250,
+      "upstream_rows": 1167724,
+      "rows_used": 5055,
+      "rows_benign": 2055,
+      "rows_malicious": 3000
+    }
+  }
+}

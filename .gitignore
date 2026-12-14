@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Generated data — regenerate with `python main.py`
+# ---------------------------------------------------------------------------
+# Hugging Face download cache (large, machine-specific)
+data/hf_cache/
+# Raw snapshots (rebuilt on each run by `python main.py`)
+data/raw/
+# Processed CSVs / embeddings (rebuilt every run)
+data/processed/
+
+# ---------------------------------------------------------------------------
+# Generated artefacts
+# ---------------------------------------------------------------------------
+# Model binaries are large (~28 MB) and fully reproducible -> not committed.
+artifacts/models/
+
+# The plots and artifacts/metrics/ are committed: small, diff-friendly
+# JSON/CSV/PNG artefacts that the README quotes.
+
+# ---------------------------------------------------------------------------
+# Logs / temp / Office lock files
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+~$*.docx
+~$*.pptx
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

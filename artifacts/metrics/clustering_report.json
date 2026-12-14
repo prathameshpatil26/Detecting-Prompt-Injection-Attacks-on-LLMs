@@ -1,0 +1,60 @@
+{
+  "selected_k": 5,
+  "selection_method": "fixed",
+  "configured_k": 5,
+  "silhouette_sweep": [
+    {
+      "k": 3,
+      "silhouette": 0.0617,
+      "inertia": 10544.236328125,
+      "min_cluster_size": 2527,
+      "max_cluster_size": 6590
+    },
+    {
+      "k": 4,
+      "silhouette": 0.0603,
+      "inertia": 10231.326171875,
+      "min_cluster_size": 2524,
+      "max_cluster_size": 4275
+    },
+    {
+      "k": 5,
+      "silhouette": 0.0589,
+      "inertia": 10040.4365234375,
+      "min_cluster_size": 1709,
+      "max_cluster_size": 3698
+    },
+    {
+      "k": 6,
+      "silhouette": 0.0584,
+      "inertia": 9919.3310546875,
+      "min_cluster_size": 1645,
+      "max_cluster_size": 3278
+    },
+    {
+      "k": 7,
+      "silhouette": 0.0605,
+      "inertia": 9753.5283203125,
+      "min_cluster_size": 955,
+      "max_cluster_size": 3339
+    },
+    {
+      "k": 8,
+      "silhouette": 0.0501,
+      "inertia": 9685.642578125,
+      "min_cluster_size": 569,
+      "max_cluster_size": 2729
+    }
+  ],
+  "malicious_prompts": 13370,
+  "pca_explained_variance_pct": 11.9,
+  "non_english_share_all_malicious": 0.08,
+  "cross_lingual_clusters": [],
+  "cluster_sizes": {
+    "0": 2438,
+    "1": 3698,
+    "2": 3025,
+    "3": 2500,
+    "4": 1709
+  }
+}
